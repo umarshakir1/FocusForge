@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-accent: #6366f1;
+}
+
+@layer components {
+    .btn-primary {
+        @apply inline-flex items-center gap-2 bg-indigo-500 hover:bg-indigo-600 text-white font-semibold px-4 py-2 rounded-lg transition-colors duration-150 cursor-pointer;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center gap-2 bg-gray-700 hover:bg-gray-600 text-gray-100 font-semibold px-4 py-2 rounded-lg transition-colors duration-150 cursor-pointer;
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-semibold px-4 py-2 rounded-lg transition-colors duration-150 cursor-pointer;
+    }
+
+    .card {
+        @apply bg-gray-900 border border-gray-800 rounded-xl p-5 shadow-sm;
+    }
+
+    .badge {
+        @apply inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full;
+    }
+
+    .badge-pending {
+        @apply inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-yellow-500/20 text-yellow-400;
+    }
+
+    .badge-active {
+        @apply inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-green-500/20 text-green-400 animate-pulse;
+    }
+
+    .badge-completed {
+        @apply inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-400;
+    }
+
+    .badge-easy {
+        @apply inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400;
+    }
+
+    .badge-medium {
+        @apply inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-400;
+    }
+
+    .badge-hard {
+        @apply inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-red-500/20 text-red-400;
+    }
+}
